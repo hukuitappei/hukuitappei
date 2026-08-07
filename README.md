@@ -4,13 +4,19 @@ COACHTECH でフルスタック Web 開発を学びながら、Web 系エンジ�
 身近な課題を、Web や AI、自動化の力で使いやすい形にすることに興味があります。  
 現在は、AI を開発パートナーとして活用する **AI 駆動開発** に関心があり、要件整理から実装・テスト・改善までの開発体験を探求しています。
 
-## 🛠️ 使える技術
+## 🛠️ 技術スタック
 
-- **バックエンド**: PHP / Laravel / Python / FastAPI
-- **フロントエンド**: HTML5 / CSS / JavaScript / TypeScript / Blade
-- **データベース**: MySQL / SQLite / Qdrant
+### 制作で使用した技術
+
+- **バックエンド**: Python / FastAPI
+- **フロントエンド**: HTML / CSS / JavaScript / TypeScript
+- **データベース**: SQLite / Qdrant
 - **AI・データ活用**: OpenAI API / LangChain / Streamlit
-- **開発環境・ツール**: Docker / Git / GitHub / GitHub Actions
+- **開発ツール**: Git / GitHub / GitHub Actions
+
+### 学習中
+
+- PHP / Laravel / MySQL / Blade / Docker
 
 ## 🚀 学習成果物
 
